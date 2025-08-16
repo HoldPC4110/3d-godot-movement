@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://b8plqxog2ou1w"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_rd3vj"]
+size = Vector3(10, 0.001, 10)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_rd3vj"]
+points = PackedVector3Array(-5, -0.0005, -5, -5, 0.000499902, -5, 5, -0.0005, -5, -5, -0.0005, 5, -5, 0.000499902, 5, 5, 0.000499902, -5, 5, -0.0005, 5, 5, 0.000499902, 5)
+
+[node name="level" type="StaticBody3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_rd3vj")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("ConvexPolygonShape3D_rd3vj")
